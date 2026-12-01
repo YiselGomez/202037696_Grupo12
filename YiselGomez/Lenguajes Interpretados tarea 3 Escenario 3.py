@@ -36,7 +36,7 @@ while intentos < max_intentos:
         print("Consulta finalizada.")
         break
 
-    direccion = consulta.upper()
+    direccion = consulta.lower()
 
     if direccion not in modbus_tuf:
         for clave, nombre in nombres_registros.items():

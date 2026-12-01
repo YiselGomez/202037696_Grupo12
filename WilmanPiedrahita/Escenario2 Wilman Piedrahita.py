@@ -22,4 +22,3 @@ for lectura in range(10):
     else:
         print("Acción: Purga de emergencia abierta")
         presion -= 0.8
-        

@@ -11,7 +11,7 @@ while sistema_activo:
     if temperatura > 130:
         print("ALERTA CRÍTICA: Parada de emergencia - Sensor MAX31855")
         sistema_activo = False
-    
+
     elif temperatura > 121:
         print("Estado: Enfriamiento activo")
         temperatura -= 3

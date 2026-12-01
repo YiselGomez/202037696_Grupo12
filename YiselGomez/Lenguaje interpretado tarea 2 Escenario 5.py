@@ -28,5 +28,3 @@ while chequeo_baterias and ciclo < MAX_CICLOS:
         voltios -= 1.5
 
 print("Monitoreo finalizado.")
-
-
