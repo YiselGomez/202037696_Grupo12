@@ -2,16 +2,12 @@
 # SISTEMA INTEGRADO DE MONITOREO Y CONTROL INDUSTRIAL
 # Programa principal de integración
 
-from YiselGomez.control_baterias import ejecutar_control_baterias
-from YiselGomez.consulta_tuf2000m import ejecutar_consulta_tuf2000m
-
-from WilmanPiedrahita.control_presion import ejecutar_control_presion
-from WilmanPiedrahita.consulta_mpu6050 import ejecutar_consulta_mpu6050
-
-from NathalyPinedo.control_temperatura import (
-    ejecutar_control_temperatura
-)
 from NathalyPinedo.consulta_bme680 import ejecutar_consulta_bme680
+from NathalyPinedo.control_temperatura import ejecutar_control_temperatura
+from WilmanPiedrahita.consulta_mpu6050 import ejecutar_consulta_mpu6050
+from WilmanPiedrahita.control_presion import ejecutar_control_presion
+from YiselGomez.consulta_tuf2000m import ejecutar_consulta_tuf2000m
+from YiselGomez.control_baterias import ejecutar_control_baterias
 
 
 def mostrar_menu():
