@@ -1,6 +1,5 @@
 # ESCENARIO 1: Control de temperatura en autoclave
 # Sensor MAX31855
-# Autora: Nathaly Pinedo Solorzano
 
 MAX_CICLOS_ESTERILIZACION = 10
 
