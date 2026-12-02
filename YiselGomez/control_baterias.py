@@ -34,7 +34,6 @@ def ejecutar_control_baterias():
 
     print("Monitoreo finalizado.")
 
-
 if __name__ == "__main__":
     ejecutar_control_baterias()
 
